@@ -24,6 +24,28 @@ No dia a dia eu pego dados de sistemas legados, limpo, transformo e levo pra den
 
 ---
 
+### 🌐 Portfólio
+
+<p align="center">
+  <a href="https://yuyukiin.github.io/"><img src="https://img.shields.io/badge/Abrir_meu_portfólio-yuyukiin.github.io-D61CF5?style=for-the-badge&logo=githubpages&logoColor=white" alt="Abrir meu portfólio"/></a>
+</p>
+
+### ⭐ Projeto em destaque
+
+<a href="https://yuyukiin.github.io/ficha-editavel-justice-league-unlimited-rpg/">
+  <img src="https://raw.githubusercontent.com/yuyukiin/ficha-editavel-justice-league-unlimited-rpg/main/docs/img/capa.png" width="100%" alt="Ficha RPG Liga da Justiça no PC e no celular"/>
+</a>
+
+**[Ficha RPG Liga da Justiça](https://github.com/yuyukiin/ficha-editavel-justice-league-unlimited-rpg)** · ficha editável e automatizada para o *Justice League Unlimited RPG*.
+Li o livro básico inteiro e transformei regras, custos e tabelas em dados estruturados: **92 poderes, 15 origens, 15 arquétipos e 77 traços, limitações e conhecimentos**, validados em tempo real por um motor de cálculo, com testes rodando no GitHub Actions.
+
+<p>
+<a href="https://yuyukiin.github.io/ficha-editavel-justice-league-unlimited-rpg/"><img src="https://img.shields.io/badge/▶_Abrir_a_ficha-2A004D?style=for-the-badge"/></a>&nbsp;
+<a href="https://github.com/yuyukiin/ficha-editavel-justice-league-unlimited-rpg"><img src="https://img.shields.io/badge/Ver_o_código-2A004D?style=for-the-badge&logo=github&logoColor=white"/></a>
+</p>
+
+---
+
 ### 🔧 O que eu faço
 
 - Pipelines de **ETL em Python + pandas** para migração entre sistemas
@@ -64,7 +86,7 @@ No dia a dia eu pego dados de sistemas legados, limpo, transformo e levo pra den
 <p>
 <a href="mailto:yuricostamachado7@gmail.com"><img src="https://img.shields.io/badge/Gmail-2A004D?style=for-the-badge&logo=gmail&logoColor=white"/></a>&nbsp;
 <a href="https://www.linkedin.com/in/yuyu-alexander/"><img src="https://img.shields.io/badge/LinkedIn-2A004D?style=for-the-badge&logo=linkedin&logoColor=white"/></a>&nbsp;
-<a href="https://yuyukiin.github.io"><img src="https://img.shields.io/badge/Portfólio-D61CF5?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
+<a href="https://yuyukiin.github.io/"><img src="https://img.shields.io/badge/Portfólio-D61CF5?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
 </p>
 
 ---
