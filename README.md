@@ -1,9 +1,5 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:2A004D,100:D61CF5&section=header"/>
 
-<table>
-<tr>
-<td width="68%" valign="top">
-
 ## Oi, eu sou o Yuri 👋
 
 Trabalho com **migração de dados e ETL em Python** na **GestãoDS**, uma healthtech de Santa Maria/RS, e estudo **Ciência da Computação na UFN**.
@@ -14,13 +10,6 @@ No dia a dia eu pego dados de sistemas legados, limpo, transformo e levo pra den
 - 🎓 Ciência da Computação @ UFN
 - 🔭 Agora: montando meus projetos de portfólio e o TCC sobre inferência de esquema em bancos legados
 - 📍 Santa Maria, RS
-
-</td>
-<td width="32%" align="center">
-<img src="images/my.png" width="150" alt="Avatar do Yuri em pixel art tomando chimarrão"/>
-</td>
-</tr>
-</table>
 
 ---
 
