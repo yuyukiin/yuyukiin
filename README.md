@@ -58,9 +58,9 @@ O texto antigo é apagado de dentro do arquivo (não só coberto), a fonte nova 
 | Projeto | O que faz | Status |
 |---|---|---|
 | **[Editor de PDF](https://yuyukiin.github.io/editor-pdf/)** | Edita o texto de um PDF no navegador | ✅ no ar |
+| **[Garimpo](https://yuyukiin.github.io/garimpo/)** | Baixa as mídias que você marcar num site: imagens, vídeos, PDFs e documentos | ✅ no ar |
+| **[Sentinela](https://yuyukiin.github.io/sentinela/)** | Acha dados sensíveis expostos num site a partir de um link | ✅ no ar |
 | **Schema Inspector** | TCC: descobre as relações entre tabelas de bancos sem documentação | 📚 em andamento |
-| **Garimpo** | Baixa as mídias que você marcar num site: imagens, PDFs, documentos e vídeos | 🔨 em planejamento |
-| **Sentinela** | Acha dados sensíveis expostos num site a partir de um link | 🔨 em planejamento |
 
 ---
 
