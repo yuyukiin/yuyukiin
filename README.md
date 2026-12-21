@@ -2,14 +2,12 @@
 
 ## Oi, eu sou o Yuri 👋
 
-Trabalho com **migração de dados e ETL em Python** na **GestãoDS**, uma healthtech de Santa Maria/RS, e estudo **Ciência da Computação na UFN**.
+Trabalho com **migração de dados e ETL em Python** e estudo **Ciência da Computação**.
 
 No dia a dia eu pego dados de sistemas legados, limpo, transformo e levo pra dentro de um banco novo, sem perder nada pelo caminho. Meu objetivo é seguir para **Engenharia de Dados**.
 
-- 💼 Assistente de Migração de Dados @ GestãoDS
-- 🎓 Ciência da Computação @ UFN
+- 💼 Migração de dados e ETL
 - 🔭 Agora: montando meus projetos de portfólio e o TCC sobre inferência de esquema em bancos legados
-- 📍 Santa Maria, RS
 
 ---
 
@@ -21,16 +19,12 @@ No dia a dia eu pego dados de sistemas legados, limpo, transformo e levo pra den
 
 ### ⭐ Projeto em destaque
 
-<a href="https://yuyukiin.github.io/ficha-editavel-justice-league-unlimited-rpg/">
-  <img src="https://raw.githubusercontent.com/yuyukiin/ficha-editavel-justice-league-unlimited-rpg/main/docs/img/capa.png" width="100%" alt="Ficha RPG Liga da Justiça no PC e no celular"/>
-</a>
-
-**[Ficha RPG Liga da Justiça](https://github.com/yuyukiin/ficha-editavel-justice-league-unlimited-rpg)** · ficha editável e automatizada para o *Justice League Unlimited RPG*.
-Li o livro básico inteiro e transformei regras, custos e tabelas em dados estruturados: **92 poderes, 15 origens, 15 arquétipos e 77 traços, limitações e conhecimentos**, validados em tempo real por um motor de cálculo, com testes rodando no GitHub Actions.
+**[Editor de PDF](https://yuyukiin.github.io/editor-pdf/)** · edite o texto de um PDF direto no navegador: clique no trecho, reescreva e baixe.
+O texto antigo é apagado de dentro do arquivo (não só coberto), a fonte nova imita a original e nada é enviado para servidor.
 
 <p>
-<a href="https://yuyukiin.github.io/ficha-editavel-justice-league-unlimited-rpg/"><img src="https://img.shields.io/badge/▶_Abrir_a_ficha-2A004D?style=for-the-badge"/></a>&nbsp;
-<a href="https://github.com/yuyukiin/ficha-editavel-justice-league-unlimited-rpg"><img src="https://img.shields.io/badge/Ver_o_código-2A004D?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://yuyukiin.github.io/editor-pdf/"><img src="https://img.shields.io/badge/▶_Abrir_o_editor-2A004D?style=for-the-badge"/></a>&nbsp;
+<a href="https://github.com/yuyukiin/editor-pdf"><img src="https://img.shields.io/badge/Ver_o_código-2A004D?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
 
 ---
@@ -59,14 +53,14 @@ Li o livro básico inteiro e transformei regras, custos e tabelas em dados estru
 
 ---
 
-### 🚧 Em construção
+### 🗂️ Projetos
 
 | Projeto | O que faz | Status |
 |---|---|---|
-| **Sentinela** | Varre um site e aponta dados sensíveis expostos (CPF, e-mail, telefone, chaves de API) | 🔨 em breve |
-| **Puxa** | Baixa vídeos de páginas com vídeo público, escolhendo a qualidade | 🔨 em breve |
-| **Garimpo** | Baixa as imagens de uma página na melhor resolução disponível | 🔨 em breve |
-| **Schema Inspector** | TCC: infere o esquema de bancos legados sem documentação | 📚 em andamento |
+| **[Editor de PDF](https://yuyukiin.github.io/editor-pdf/)** | Edita o texto de um PDF no navegador | ✅ no ar |
+| **Schema Inspector** | TCC: descobre as relações entre tabelas de bancos sem documentação | 📚 em andamento |
+| **Garimpo** | Baixa as mídias que você marcar num site: imagens, PDFs, documentos e vídeos | 🔨 em planejamento |
+| **Sentinela** | Acha dados sensíveis expostos num site a partir de um link | 🔨 em planejamento |
 
 ---
 
