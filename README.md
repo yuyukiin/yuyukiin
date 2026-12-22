@@ -14,6 +14,7 @@ Um pedido duplicado infla o total. Um pedido sem valor esconde receita. Neste ex
 
 | Experimente | O que construí | Código |
 | --- | --- | --- |
+| [Fluxo](https://yuyukiin.github.io/fluxo/) | Um painel do Pix em 5.571 municípios. O pipeline valida os dados do Banco Central e confere os totais por UF antes da publicação. | [Python e SQLite](https://github.com/yuyukiin/yuyukiin.github.io/tree/main/fluxo) |
 | [Garimpo](https://yuyukiin.github.io/garimpo/) | Um pipeline em Python que identifica mídias, agrupa versões e gera um ZIP com um catálogo dos arquivos. | [Python e Three.js](https://github.com/yuyukiin/garimpo) |
 | [Sentinela](https://yuyukiin.github.io/sentinela/) | Um relatório que aponta onde um site autorizado expõe dados sensíveis. Os valores aparecem mascarados e agrupados por risco. | [Python e JavaScript](https://github.com/yuyukiin/sentinela) |
 | [Editor de PDF](https://yuyukiin.github.io/editor-pdf/) | Um editor que roda no navegador, sem enviar o arquivo a um servidor. Ele avisa quando só consegue cobrir o texto original. | [PDF.js e pdf-lib](https://github.com/yuyukiin/editor-pdf) |
