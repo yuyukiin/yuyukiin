@@ -2,21 +2,28 @@
 
 [Portfólio](https://yuyukiin.github.io/) · [LinkedIn](https://www.linkedin.com/in/yuyu-alexander/) · [E-mail](mailto:yuricostamachado7@gmail.com)
 
-Trabalho com **migração de dados e ETL**. Uso Python, pandas e SQL para extrair registros de sistemas legados, padronizar formatos e conferir o que chegou ao banco de destino. No dia a dia, trabalho com Firebird, SQL Server, MySQL e PostgreSQL. Também estudo MongoDB, Docker e AWS.
+Trabalho com **migração de dados**. Uso Python, pandas e SQL para extrair registros de sistemas legados, ajustar formatos e conferir se os dados de origem e destino batem. Curso Ciência da Computação na UFN e quero atuar como analista de dados.
 
-Curso Ciência da Computação e quero atuar como analista de dados. No meu TCC, o **Schema Inspector**, investigo como descobrir relações entre tabelas quando o banco não tem documentação. A [simulação no portfólio](https://yuyukiin.github.io/#demo) usa dados fictícios para mostrar como o nome e o tipo de uma coluna influenciam essa análise.
+## Projetos de dados
 
-### [Quanto entrou no caixa?](https://yuyukiin.github.io/#migracao)
+### [Fluxo · Pix por município](https://yuyukiin.github.io/fluxo/)
 
-Um pedido duplicado infla o total. Um pedido sem valor esconde receita. Neste exemplo com seis linhas fictícias, você pode conferir a origem, aplicar o valor da nota que faltava e baixar o CSV validado. [Ver as regras de transformação](https://github.com/yuyukiin/yuyukiin.github.io/blob/main/migracao.js).
+Em Santa Maria (RS), de outubro para novembro de 2026, o valor recebido via Pix **subiu 3,0%** e a quantidade de transações **caiu 1,7%**. O valor médio de cada Pix recebido passou de R$ 476,08 para R$ 498,47.
 
-## Projetos
+Montei um pipeline em Python e SQLite para consultar os dados do Banco Central e comparar 5.571 municípios. O processo guarda os valores em centavos, rejeita registros duplicados e permite refazer a carga quando a fonte revisa um mês.
 
-| Experimente | O que construí | Código |
-| --- | --- | --- |
-| [Fluxo](https://yuyukiin.github.io/fluxo/) | Um painel do Pix em 5.571 municípios. O pipeline valida os dados do Banco Central e confere os totais por UF antes da publicação. | [Python e SQLite](https://github.com/yuyukiin/yuyukiin.github.io/tree/main/fluxo) |
-| [Garimpo](https://yuyukiin.github.io/garimpo/) | Um pipeline em Python que identifica mídias, agrupa versões e gera um ZIP com um catálogo dos arquivos. | [Python e Three.js](https://github.com/yuyukiin/garimpo) |
-| [Sentinela](https://yuyukiin.github.io/sentinela/) | Um relatório que aponta onde um site autorizado expõe dados sensíveis. Os valores aparecem mascarados e agrupados por risco. | [Python e JavaScript](https://github.com/yuyukiin/sentinela) |
-| [Editor de PDF](https://yuyukiin.github.io/editor-pdf/) | Um editor que roda no navegador, sem enviar o arquivo a um servidor. Ele avisa quando só consegue cobrir o texto original. | [PDF.js e pdf-lib](https://github.com/yuyukiin/editor-pdf) |
+[Explorar Santa Maria](https://yuyukiin.github.io/fluxo/?cidade=4316907&mes=202611&tipo=todos) · [Ver o pipeline](https://github.com/yuyukiin/yuyukiin.github.io/blob/main/fluxo/pipeline.py) · [Conferir os testes](https://github.com/yuyukiin/yuyukiin.github.io/blob/main/fluxo/test_pipeline.py)
+
+### [Schema Inspector · TCC em andamento](https://yuyukiin.github.io/#demo)
+
+Como descobrir quais tabelas se relacionam quando o banco não tem documentação? No meu TCC, uso os nomes, tipos, chaves e índices para sugerir vínculos e mostrar as evidências em um diagrama. A [simulação interativa](https://yuyukiin.github.io/#demo) ilustra uma dessas regras com duas tabelas fictícias.
+
+## Outras ferramentas
+
+- **[Sentinela](https://yuyukiin.github.io/sentinela/)** localiza dados pessoais expostos em sites autorizados e agrupa os achados por risco. [Código](https://github.com/yuyukiin/sentinela)
+- **[Garimpo](https://yuyukiin.github.io/garimpo/)** reúne as versões de cada mídia de uma página e gera um ZIP com os arquivos escolhidos e um catálogo. [Código](https://github.com/yuyukiin/garimpo)
+- **[Editor de PDF](https://yuyukiin.github.io/editor-pdf/)** permite corrigir texto direto no navegador, sem enviar o arquivo a um servidor. [Código](https://github.com/yuyukiin/editor-pdf)
+
+Trabalho com Firebird, SQL Server, MySQL e PostgreSQL. Também estudo MongoDB, Docker e AWS.
 
 <sub>Saturno renderizado pelo [shader do portfólio](https://github.com/yuyukiin/yuyukiin.github.io/blob/main/orbita.js) com textura adaptada de [Solar System Scope](https://www.solarsystemscope.com/textures/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).</sub>
