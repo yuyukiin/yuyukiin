@@ -4,7 +4,11 @@
 
 Trabalho com **migração de dados e ETL**. Uso Python, pandas e SQL para extrair registros de sistemas legados, padronizar formatos e conferir o que chegou ao banco de destino. No dia a dia, trabalho com Firebird, SQL Server, MySQL e PostgreSQL. Também estudo MongoDB, Docker e AWS.
 
-Curso Ciência da Computação e quero seguir em engenharia de dados. No meu TCC, o **Schema Inspector**, investigo como descobrir relações entre tabelas quando o banco não tem documentação. A [simulação no portfólio](https://yuyukiin.github.io/#projetos) usa dados fictícios para mostrar como o nome e o tipo de uma coluna influenciam essa análise.
+Curso Ciência da Computação e quero atuar como analista de dados. No meu TCC, o **Schema Inspector**, investigo como descobrir relações entre tabelas quando o banco não tem documentação. A [simulação no portfólio](https://yuyukiin.github.io/#demo) usa dados fictícios para mostrar como o nome e o tipo de uma coluna influenciam essa análise.
+
+### [Quanto entrou no caixa?](https://yuyukiin.github.io/#migracao)
+
+Um pedido duplicado infla o total. Um pedido sem valor esconde receita. Neste exemplo com seis linhas fictícias, você pode conferir a origem, aplicar o valor da nota que faltava e baixar o CSV validado. [Ver as regras de transformação](https://github.com/yuyukiin/yuyukiin.github.io/blob/main/migracao.js).
 
 ## Projetos
 
