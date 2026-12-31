@@ -25,7 +25,7 @@ Criei um painel para comparar os Pix pagos e recebidos em 5.571 municípios. Qua
 
 Como descobrir quais tabelas se relacionam quando falta documentação? No meu TCC, analiso nomes, tipos de colunas, chaves e índices. Na simulação, troque o tipo de `pedidos.cliente_id` de `INT` para `DATE` e veja o que muda.
 
-[Abrir simulação com tabelas fictícias](https://yuyukiin.github.io/#demo)
+[Abrir simulação com tabelas fictícias](https://yuyukiin.github.io/schema-inspector/)
 
 ## Outras ferramentas
 
