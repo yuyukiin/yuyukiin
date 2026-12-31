@@ -1,29 +1,38 @@
 [![Yuri Alexander — Migração de dados com Python e SQL](images/saturno.webp)](https://yuyukiin.github.io/)
 
-[Portfólio](https://yuyukiin.github.io/) · [LinkedIn](https://www.linkedin.com/in/yuyu-alexander/) · [E-mail](mailto:yuricostamachado7@gmail.com)
+<p align="center">
+  <a href="https://yuyukiin.github.io/"><strong>Portfólio</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/yuyu-alexander/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:yuricostamachado7@gmail.com">E-mail</a>
+</p>
 
-Trabalho com **migração de dados**. Uso Python, pandas e SQL para extrair registros de sistemas legados, ajustar formatos e conferir se os dados de origem e destino batem. Curso Ciência da Computação na UFN e quero atuar como analista de dados.
+Trabalho com **migração de dados na GestãoDS** e curso Ciência da Computação na UFN, em Santa Maria (RS).
+
+Mapeio campos entre sistemas, padronizo registros com **Python e pandas** e uso **SQL** para comparar os dados antes e depois de cada importação.
+
+**Bancos de dados** · Firebird, SQL Server, MySQL e PostgreSQL  
+**Em estudo** · MongoDB, Docker e AWS
 
 ## Projetos de dados
 
-### [Fluxo · Pix por município](https://yuyukiin.github.io/fluxo/)
+**[Fluxo](https://yuyukiin.github.io/fluxo/)** · Pix por município
 
-Em Santa Maria (RS), de outubro para novembro de 2026, o valor recebido via Pix **subiu 3,0%** e a quantidade de transações **caiu 1,7%**. O valor médio de cada Pix recebido passou de R$ 476,08 para R$ 498,47.
+Criei um painel para comparar os Pix pagos e recebidos em 5.571 municípios. Quando o Banco Central revisa um mês, posso reprocessar só esse período. A rotina em Python mantém os dados anteriores no SQLite se a nova carga falhar.
 
-Montei um pipeline em Python e SQLite para consultar os dados do Banco Central e comparar 5.571 municípios. O processo guarda os valores em centavos, rejeita registros duplicados e permite refazer a carga quando a fonte revisa um mês.
+[Explorar Santa Maria](https://yuyukiin.github.io/fluxo/?cidade=4316907&mes=202611&tipo=todos) · [Pipeline](https://github.com/yuyukiin/yuyukiin.github.io/blob/main/fluxo/pipeline.py) · [Testes](https://github.com/yuyukiin/yuyukiin.github.io/blob/main/fluxo/test_pipeline.py)
 
-[Explorar Santa Maria](https://yuyukiin.github.io/fluxo/?cidade=4316907&mes=202611&tipo=todos) · [Ver o pipeline](https://github.com/yuyukiin/yuyukiin.github.io/blob/main/fluxo/pipeline.py) · [Conferir os testes](https://github.com/yuyukiin/yuyukiin.github.io/blob/main/fluxo/test_pipeline.py)
+**Schema Inspector** · TCC em andamento
 
-### [Schema Inspector · TCC em andamento](https://yuyukiin.github.io/#demo)
+Como descobrir quais tabelas se relacionam quando falta documentação? No meu TCC, analiso nomes, tipos de colunas, chaves e índices. Na simulação, troque o tipo de `pedidos.cliente_id` de `INT` para `DATE` e veja o que muda.
 
-Como descobrir quais tabelas se relacionam quando o banco não tem documentação? No meu TCC, uso os nomes, tipos, chaves e índices para sugerir vínculos e mostrar as evidências em um diagrama. A [simulação interativa](https://yuyukiin.github.io/#demo) ilustra uma dessas regras com duas tabelas fictícias.
+[Abrir simulação com tabelas fictícias](https://yuyukiin.github.io/#demo)
 
 ## Outras ferramentas
 
-- **[Sentinela](https://yuyukiin.github.io/sentinela/)** localiza dados pessoais expostos em sites autorizados e agrupa os achados por risco. [Código](https://github.com/yuyukiin/sentinela)
-- **[Garimpo](https://yuyukiin.github.io/garimpo/)** reúne as versões de cada mídia de uma página e gera um ZIP com os arquivos escolhidos e um catálogo. [Código](https://github.com/yuyukiin/garimpo)
-- **[Editor de PDF](https://yuyukiin.github.io/editor-pdf/)** permite corrigir texto direto no navegador, sem enviar o arquivo a um servidor. [Código](https://github.com/yuyukiin/editor-pdf)
-
-Trabalho com Firebird, SQL Server, MySQL e PostgreSQL. Também estudo MongoDB, Docker e AWS.
+| Projeto | O que faz | Fonte |
+| --- | --- | --- |
+| [Sentinela](https://yuyukiin.github.io/sentinela/) | Sinaliza dados expostos em sites autorizados e mascara os valores. | [Ver código](https://github.com/yuyukiin/sentinela) |
+| [Garimpo](https://yuyukiin.github.io/garimpo/) | Reúne mídias de uma página e permite escolher a qualidade. | [Ver código](https://github.com/yuyukiin/garimpo) |
+| [Editor de PDF](https://yuyukiin.github.io/editor-pdf/) | Permite editar texto sem enviar o PDF a um servidor. | [Ver código](https://github.com/yuyukiin/editor-pdf) |
 
 <sub>Saturno renderizado pelo [shader do portfólio](https://github.com/yuyukiin/yuyukiin.github.io/blob/main/orbita.js) com textura adaptada de [Solar System Scope](https://www.solarsystemscope.com/textures/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).</sub>
